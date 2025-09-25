@@ -1,0 +1,9 @@
+# ninja log v6
+23	633	7803170386437898	pl_autogen/timestamp	39215fee4d43926f
+23	633	7803170386437898	pl_autogen/mocs_compilation.cpp	39215fee4d43926f
+23	633	7803170386437898	D:/qt/pl/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/pl_autogen/timestamp	39215fee4d43926f
+23	633	7803170386437898	D:/qt/pl/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/pl_autogen/mocs_compilation.cpp	39215fee4d43926f
+636	2070	7803170387131156	CMakeFiles/pl.dir/pl_autogen/mocs_compilation.cpp.obj	1b6e1340c26ac263
+646	2099	7803170387228309	CMakeFiles/pl.dir/main.cpp.obj	548dd3d393cfb493
+655	2111	7803170387315932	CMakeFiles/pl.dir/mainwindow.cpp.obj	3cd8827d14ebb419
+2111	2315	7803170401871522	pl.exe	2a4384b63ea14498

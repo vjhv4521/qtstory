@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-0c82f3b50cdc86c51893.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "pl",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "pl::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pl-Debug-8f047add46db2e9a1a8e.json",
+					"name" : "pl",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pl_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pl_autogen-Debug-ea6633c946ab48cda649.json",
+					"name" : "pl_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pl_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pl_autogen_timestamp_deps-Debug-980b4deb1a4183239e51.json",
+					"name" : "pl_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/qt/pl/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug",
+		"source" : "D:/qt/pl"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
